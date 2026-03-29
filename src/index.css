@@ -1,0 +1,64 @@
+body{
+  margin: 50 auto;
+  height: 100vh;
+  place-items: center;
+  display: grid;
+  /* background-color: rgb(9, 9, 78); */
+  background: linear-gradient(to right, rgb(9, 9, 78), rgb(12, 12, 53));
+}
+.mainDiv{
+  border: 1px solid black;
+  width: 100%;
+  margin:50px auto ;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: rgb(12, 12, 53);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+.mainDiv:hover{
+  box-shadow: 0px 0px 10px whitesmoke;
+}
+.headingTag{
+  margin: 20px;
+  font-weight: bold;
+}
+.inputFieldsDiv{
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+.inputFieldsDiv button{
+  min-width: 100px;
+  transition : 0.3s;
+}
+.inputFieldsDiv button:hover{
+  transform : scale(1.05)
+}
+
+#outlined-basic{
+  color: black;
+  background-color: white;
+  border: none;
+}
+#checkBox{
+  background-color: white;
+  border-color: white;
+}
+
+.renderDiv{
+  margin: 20px;
+  list-style: none;
+}
+.renderDiv ul{
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+.renderDiv button{
+  font-size: 12px;
+  padding : 5px 10px;
+}
+
